@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "optical-flow-lab"
+version = "1.0.0"
+description = "Optical flow and motion tracking from scratch: Lucas-Kanade, Horn-Schunck, pyramidal LK, centroid tracking, with exact synthetic ground truth."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=1.24",
+    "matplotlib>=3.6",
+]
+
+[project.scripts]
+optical-flow-lab = "optical_flow_lab.cli:main"
+
+[tool.setuptools]
+packages = ["optical_flow_lab"]
